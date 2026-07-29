@@ -378,7 +378,7 @@ if APIARIO_API_KEY:
     if APIARIO_API_BASE_URL not in OPENAI_API_BASE_URLS:
         OPENAI_API_BASE_URLS.insert(0, APIARIO_API_BASE_URL)
         OPENAI_API_KEYS.insert(0, APIARIO_API_KEY)
-        OPENAI_API_CONFIGS[str(len(OPENAI_API_BASE_URLS) - 1)] = {
+        OPENAI_API_CONFIGS[APIARIO_API_BASE_URL] = {
             'provider': 'apiario',
             'connection_type': 'external',
         }
